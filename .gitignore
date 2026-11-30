@@ -17,3 +17,7 @@ despues-de-las-5pm/work/
 
 # promo del SUV: intermedios (referencias, pruebas, fotogramas del render)
 suv-promo/work/
+
+# tráiler de la app para mamás: dependencias e intermedios
+trailer-app-mamas/node_modules/
+trailer-app-mamas/work/

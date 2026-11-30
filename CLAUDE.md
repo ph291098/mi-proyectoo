@@ -27,6 +27,10 @@
   reconstruido de 3 imágenes (`modelo/suv.glb`), escena de Blender (`modelo/*.blend`, se regenera con `scripts/escena.py`),
   vídeos de Seedance 2.5 (el bueno es `out/suv-nieve-hiperrealista-1080p*.mp4`) y animación de Blender en `out/`.
   Para que un vídeo de producto salga hiperrealista: primero fotogramas clave fotográficos con GPT Image 2.6, y esos como referencia del vídeo. En la nube no hay GPU: Blender solo rinde con Cycles CPU.
+- `trailer-app-mamas/`: tráiler vertical de 31 s de una app compañera para mamás (criatura naranja de `ref/criatura.jpg`).
+  Hecho sin generadores de vídeo: la criatura es una marioneta por capas sacada de su imagen (`scripts/prepara_criatura.py`),
+  decorados y mamá en Blender por capas (`scripts/escenas.py`) y montaje en Remotion (`src/`). Voces de ElevenLabs,
+  música y efectos sintetizados. El encargo está en `brief.md`.
 - Coolvetica tiene licencia de escritorio: nunca se sube al repo (solo su ruta local).
 
 ## Moodboards de vídeo

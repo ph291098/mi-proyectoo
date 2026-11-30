@@ -1,6 +1,6 @@
 # Tráiler de la app compañera para mamás ocupadas
 
-Estado: pendiente de generar (sin créditos en Higgsfield el 30-11-2026). Referencia del personaje: `ref/criatura.jpg`.
+Referencia del personaje: `ref/criatura.jpg`. Cómo se hizo y cómo rehacerlo: `README.md`.
 
 ## Encargo (texto de Pablo, tal cual)
 
@@ -37,19 +37,12 @@ Morning. The creature, wearing a silly new hat, peeks out of its
 house holding a note and whispers "School form is due today.
 You've got this." The mom smiles and hugs her kid at the door.
 
-## Plan de producción
+## Frases añadidas
 
-Duración prevista: 28 s (escenas de 5, 5, 5, 7 y 6 s), un clip por escena para poder repetir solo la que falle.
+El encargo pide que la mamá dicte «una lista de la compra larga» sin dar las palabras. La frase que se grabó es
+«Eggs, tortillas, manzanas, cilantro, almond milk…», para que la corrección «oat milk, not almond» tenga sentido.
 
-1. Fotogramas clave con GPT Image 2.6 a partir de `ref/criatura.jpg`: la mamá, la casita dentro del teléfono
-   y un fotograma por escena (unos 10 créditos). Fijan el diseño de la criatura y el de la mamá.
-2. Vídeo por escena con esos fotogramas como referencia, con diálogo y sonido generados.
-3. Montaje con ffmpeg, audio a −14 LUFS, sin texto en pantalla.
+## Costes cotizados en Higgsfield (por si se quiere una versión generada)
 
-Costes cotizados en Higgsfield para 28 s en 9:16:
-
-| Modelo | Coste del vídeo |
-|---|---|
-| MAGI-2 a 1080p | 70 créditos (sin probar todavía con este personaje) |
-| Seedance 2.5 a 720p | 84 de borradores + 196 del final |
-| Seedance 2.5 a 1080p | 84 de borradores + 448 del final |
+El 30-11-2026 no había créditos, así que el tráiler se hizo en local. Para 28 s en 9:16: MAGI-2 a 1080p, 70 créditos;
+Seedance 2.5, 84 de borradores más 196 (720p) o 448 (1080p).
