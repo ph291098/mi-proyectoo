@@ -14,7 +14,7 @@ export const E2: React.FC = () => {
   const d = h1 as any;
   const dentro = colocar(d.dentro.pie, d.dentro.alto1), fuera = colocar(d.fuera.pie, d.fuera.alto1);
   const abre = rampa(tl, 0.48, 0.98);
-  const kPuerta = Math.round(abre * 6);
+  const kPuerta = Math.round(abre * 5);
   const sal = rampa(tl, 0.95, 1.3);
   const x = lerp(dentro.x, fuera.x, sal), alto = lerp(dentro.alto, fuera.alto, sal);
   const salto2 = rampa(t, 9.5, 9.9, (v) => v);

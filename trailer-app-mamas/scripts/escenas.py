@@ -447,7 +447,7 @@ def toma_h1(manana=False):
     b3d.desactiva("puerta")
     render(f"{SAL}/{pref}_fondo.png")
     b3d.desactiva("puerta", False)
-    for k, ang in enumerate(ANGULOS_PUERTA if not manana else (-62,)):
+    for k, ang in enumerate(ANGULOS_PUERTA if not manana else (-86,)):
         piv.rotation_euler = (0, 0, R(ang))
         render(f"{SAL}/{pref}_puerta_{k}.png", visibles=["puerta"], transparente=True)
     guarda_json(f"{SAL}/{pref}.json", datos)

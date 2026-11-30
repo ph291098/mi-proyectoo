@@ -17,7 +17,7 @@ export const CasaQuieta: React.FC<{ tipo: "h1" | "h1m" | "h2" | "h3"; t: number;
     return (
       <div style={{ position: "absolute", inset: 0 }}>
         <Capa nombre={`${tipo}_fondo`} />
-        <Capa nombre={tipo === "h1" ? `h1_puerta_${puertaCerrada ? 0 : 6}` : "h1m_puerta_0"} />
+        <Capa nombre={tipo === "h1" ? `h1_puerta_${puertaCerrada ? 0 : 5}` : "h1m_puerta_0"} />
         {conCriatura && !puertaCerrada ? <Criatura {...c} sy={respira} rizo={rizo} saludo={saludo} ojos={ojos} sombra /> : null}
       </div>
     );

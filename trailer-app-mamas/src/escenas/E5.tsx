@@ -34,7 +34,7 @@ const Asoma: React.FC<{ tl: number; t: number }> = ({ tl, t }) => {
   const entra = rampa(tl, 0.3, 0.85, Easing.out(Easing.back(1.3)));
   const animo = rampa(t, 27.1, 27.3); // «You've got this»
   const salto = rampa(t, 27.15, 27.5, (v) => v);
-  const x = lerp(c.x + 640, c.x + 112, entra);
+  const x = lerp(c.x + 640, c.x + 82, entra);
   const s = 1.0 + 0.07 * rampa(tl, 0, 4.2, (v) => v);
   const cae = rebote(t, 27.5, 18, 8);
   return (
