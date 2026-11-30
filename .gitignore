@@ -21,3 +21,5 @@ suv-promo/work/
 # tráiler de la app para mamás: dependencias e intermedios
 trailer-app-mamas/node_modules/
 trailer-app-mamas/work/
+# provisional: las capas se están renderizando; se quitará esta línea para subir las finales
+trailer-app-mamas/public/capas/
